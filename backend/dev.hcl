@@ -1,2 +1,2 @@
 bucket = "chickeneatinpizza-tfstates"
-key    = "seerr-development.tfstate"
+key    = "vultr-development.tfstate"

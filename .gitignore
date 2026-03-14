@@ -6,6 +6,9 @@
 *.tfstate
 *.tfstate.*
 
+import*.tf
+*.tfplan*
+
 override.tf
 override.tf.json
 *_override.tf
@@ -13,7 +16,7 @@ override.tf.json
 
 .terraform.tfstate.lock.info
 
-#*tfplan*   
+
 
 crash.log
 crash.*.log
